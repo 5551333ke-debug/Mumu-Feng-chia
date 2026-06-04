@@ -1,0 +1,9 @@
+# Ignore macOS metadata
+.DS_Store
+**/.DS_Store
+__MACOSX/
+**/__MACOSX/
+._*
+
+# Ignore nested duplicate repo
+agents/Mumu-Feng-chia/
